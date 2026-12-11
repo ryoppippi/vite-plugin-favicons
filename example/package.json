@@ -10,16 +10,16 @@
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
   },
   "devDependencies": {
-    "@shikijs/markdown-it": "^4.6.0",
+    "@shikijs/markdown-it": "^4.6.1",
     "@sveltejs/adapter-auto": "^9.0.0",
     "@sveltejs/adapter-static": "^4.0.1",
-    "@sveltejs/kit": "^3.4.1",
-    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@sveltejs/kit": "^3.5.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/markdown-it": "^14.2.0",
     "html-format": "^1.1.7",
     "markdown-it": "^15.0.3",
-    "svelte": "^5.59.2",
-    "svelte-check": "^4.7.8",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
     "typescript": "catalog:build",
     "vite": "catalog:build",
     "vite-plugin-favicons": "workspace:*"
