@@ -2,7 +2,7 @@
 	"name": "vite-plugin-favicons",
 	"type": "module",
 	"version": "0.2.0",
-	"packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975",
+	"packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0",
 	"author": "ryoppippi",
 	"repository": {
 		"type": "git",
@@ -40,7 +40,7 @@
 		"std-env": "^4.3.0"
 	},
 	"devDependencies": {
-		"@antfu/ni": "^30.6.0",
+		"@antfu/ni": "^30.7.0",
 		"@ryoppippi/eslint-config": "^0.4.0",
 		"bumpp": "^12.3.0",
 		"dts-buddy": "^0.8.3",
